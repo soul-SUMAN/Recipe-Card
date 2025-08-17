@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chocolate Cake Recipe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="recipe-card">
+        <h1 class="recipe-title">Delicious Chocolate Cake🍰</h1>
+        <div class="dish-image">
+            <img src="cake-image.jpg" alt="A delicious chocolate cake">
+        </div>
+
+        <div class="info-section">
+            <p><strong>Prep Time:</strong> <span id="prep-time">45 minutes</span></p>
+            <p><strong>Bake Time:</strong> <span id="bake-time">30-35 minutes</span></p>
+            <p><strong>Serving Size:</strong> <span id="serving-size">8-10 people</span></p>
+        </div>
+
+        <div class="section-toggle">
+            <button id="toggle-ingredients">Show Ingredients</button>
+            <button id="toggle-instructions">Show Instructions</button>
+        </div>
+
+        <div class="ingredients-section collapsed">
+            <h2>Ingredients</h2>
+            <ul>
+                <li>1 ½ cups all-purpose flour</li>
+                <li>1 ½ cups granulated sugar</li>
+                <li>¾ cup unsweetened cocoa powder</li>
+                <li>1 ½ tsp baking soda</li>
+                <li>¾ tsp baking powder</li>
+                <li>¾ tsp salt</li>
+                <li>1 cup buttermilk</li>
+                <li>½ cup vegetable oil</li>
+                <li>2 large eggs</li>
+                <li>1 tsp vanilla extract</li>
+                <li>1 cup boiling water</li>
+            </ul>
+        </div>
+
+        <div class="instructions-section collapsed">
+            <h2>Instructions</h2>
+            <div class="progress-bar-container">
+                <div class="progress-bar"></div>
+            </div>
+            <ol>
+                <li class="step" data-step="1">Preheat oven to 350°F (175°C). Grease and flour two 9-inch round cake pans.</li>
+                <li class="step" data-step="2">In a large bowl, whisk together flour, sugar, cocoa, baking soda, baking powder, and salt.</li>
+                <li class="step" data-step="3">Add buttermilk, oil, eggs, and vanilla extract; beat with an electric mixer on medium speed for 2 minutes.</li>
+                <li class="step" data-step="4">Stir in boiling water (batter will be thin). Pour evenly into prepared pans.</li>
+                <li class="step" data-step="5">Bake for 30-35 minutes, or until a wooden skewer inserted into the center comes out clean.</li>
+                <li class="step" data-step="6">Let cool in the pans for 10 minutes before inverting onto a wire rack to cool completely.</li>
+                <li class="step" data-step="7">Frost with your favorite chocolate frosting and enjoy!</li>
+            </ol>
+            <div class="navigation-buttons">
+                <button id="start-cooking">Start Cooking</button>
+                <button id="next-step" disabled>Next Step</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
